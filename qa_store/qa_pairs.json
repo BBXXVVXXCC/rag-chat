@@ -1,0 +1,2322 @@
+[
+  {
+    "question": "什么是我将主管？",
+    "answer": "“通过下属实现经营者的目标的人”",
+    "qa_type": "definition",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_6"
+  },
+  {
+    "question": "什么是“完成具体业务”？",
+    "answer": "日常的实际工作和业务操作，程式化的内容相对比较多",
+    "qa_type": "definition",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_6"
+  },
+  {
+    "question": "将工作包含哪些内容？",
+    "answer": "“实现经营者的目标”和“完成具体业务”两大类",
+    "qa_type": "framework",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_6"
+  },
+  {
+    "question": "公司里的问题大致可以包含哪些内容？",
+    "answer": "两种：一种是以结果的形式出现的，另一种是以原因的形式出现的",
+    "qa_type": "framework",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_12"
+  },
+  {
+    "question": "主管的工作大体包含哪些内容？",
+    "answer": "“业务管理”和“员工管理”（即对工作本身的管理和对人的管理）两大部分，具体还可以细分为“制定方针”“ 推进业务”“ 掌控下属”和“协助领导”等四项内容",
+    "qa_type": "framework",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_15"
+  },
+  {
+    "question": "我将目标管理包含哪些内容？",
+    "answer": "三种类型：沟通型目标管理、培养能力开发型目标管理和绩效主义实现型目标管理",
+    "qa_type": "framework",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_20"
+  },
+  {
+    "question": "什么是判断？",
+    "answer": "在能够分析信息、充分掌握情况的来龙去脉的基础上做出决定",
+    "qa_type": "definition",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_39"
+  },
+  {
+    "question": "日本人在这个测试中的平均得包含哪些内容？",
+    "answer": "：A 凝聚性 10.03、B 接纳性 13.45、C 辨别性 11.06、D 扩展性 10.13、E 保全性 11.51、S 压力 7.94",
+    "qa_type": "framework",
+    "source_doc": "10人以下小团队管理手册-堀之内克彦",
+    "chapter": "10 人以下小团队管理手册",
+    "chunk_id": "10人以下小团队管理手册-堀之内克彦_small_chunk_45"
+  },
+  {
+    "question": "什么是这里的活动？",
+    "answer": "企业所发起的营利活动，因此市场营销的前提就是有效利用预算、时间和劳动力等有限资源，创造\"让他人持续购买的机制\"",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_15"
+  },
+  {
+    "question": "什么是通常？",
+    "answer": "创造\"让他人购买的机制\"的活动",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_15"
+  },
+  {
+    "question": "什么是笼统来说就？",
+    "answer": "\"[共享爱好与价值观的集团]{.kindle-cn-bold}\"",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_32"
+  },
+  {
+    "question": "什么是例如F1层？",
+    "answer": "从20岁到34岁的女性，F2层则指35岁到49岁的女性，使用方法是\"推荐F1层这种商品\"（通过像这样区分市场，对顾客进行分区处理）",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_32"
+  },
+  {
+    "question": "企业是包含哪些内容？",
+    "answer": "性别、出身和国籍均不同的人",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_34"
+  },
+  {
+    "question": "什么是而当时的市场营销被？",
+    "answer": "\"商人从事生产活动或创造经济生产力时的正当手段\"",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_37"
+  },
+  {
+    "question": "什么是3C分析？",
+    "answer": "对公司（Company）、顾客（Customer）和竞争（Competitor）的分析",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_44"
+  },
+  {
+    "question": "什么是所谓STP就？",
+    "answer": "细分（Segmentation）、目标（Targeting）、定位（Positioning）的第一个字母",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_47"
+  },
+  {
+    "question": "什么是从而将其？",
+    "answer": "更加\"精密的市场\"来掌握",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_48"
+  },
+  {
+    "question": "将有相同需求的人包含哪些内容？",
+    "answer": "不同集团，从而将其定义为更加\"精密的市场\"来掌握",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_48"
+  },
+  {
+    "question": "将市场划包含哪些内容？",
+    "answer": "某些同样的集团就是\"细分（划分区域）\"，而从这些分区中选择顾客则是\"目标（将某个分区定为目标）\"",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_49"
+  },
+  {
+    "question": "什么是[定位一般？",
+    "answer": "决定\"让顾客如何认识本公司商品\"的行为",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_56"
+  },
+  {
+    "question": "要将顾客包含哪些内容？",
+    "answer": "多个集团，并从中选出最好销售的集团（S和T）",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_62"
+  },
+  {
+    "question": "即使划包含哪些内容？",
+    "answer": "关东和关西，法律也没有太大差异，区域划分则不像美国的地域分类那么有效",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_63"
+  },
+  {
+    "question": "什么是这里所说的逻辑树手法就？",
+    "answer": "针对某个对象做细致的属性筛选，通过重复以上行为锁定有意向于本公司商品的假定顾客群，迅速满足其诉求",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_64"
+  },
+  {
+    "question": "什么是所谓P？",
+    "answer": "找出商品定位，也是从顾客角度出发的反向视角",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_68"
+  },
+  {
+    "question": "什么是.calibre7}\"黑皮夹克\"就？",
+    "answer": "身穿黑色皮质外套的不良青年们",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_73"
+  },
+  {
+    "question": "即划包含哪些内容？",
+    "answer": "获胜组和失败组两个极端的排序方法",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "",
+    "chunk_id": "MBA轻松读_small_chunk_82"
+  },
+  {
+    "question": "什么是要素？",
+    "answer": "五力里的\"业内竞争\"、\"新入行者的威胁\"等等",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第3章 利用框架来节约时间和精力 {#part0095.html#calibre_pb_0 .kindle-cn-hea",
+    "chunk_id": "MBA轻松读_small_chunk_133"
+  },
+  {
+    "question": "什么是商务活动中的好论点？",
+    "answer": "最终能帮助企业提升价值的论点",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第4章 打造具有说服力的主张 {#part0104.html#calibre_pb_0 .kindle-cn-headi",
+    "chunk_id": "MBA轻松读_small_chunk_142"
+  },
+  {
+    "question": "什么是广义的核心技术？",
+    "answer": "，产生附加价值的技术与机能",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第2章　多样性的组织形态 {#part0126_split_000.html#calibre_pb_1 .calibre",
+    "chunk_id": "MBA轻松读_small_chunk_168"
+  },
+  {
+    "question": "什么是核心技术决定组织就？",
+    "answer": "\"[为适应商业模式的改变，组织形态也会发生变化\"]{.kindle-cn-bold}",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第2章　多样性的组织形态 {#part0126_split_000.html#calibre_pb_1 .calibre",
+    "chunk_id": "MBA轻松读_small_chunk_168"
+  },
+  {
+    "question": "什么是研究员制度？",
+    "answer": "，为了让拥有较高专业能力的员工发挥其能力而专门为其制定的有别于其他职位的特定职位",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第3章　在组织中工作 {#part0127_split_000.html#calibre_pb_1 .calibre23",
+    "chunk_id": "MBA轻松读_small_chunk_176"
+  },
+  {
+    "question": "将工作划包含哪些内容？",
+    "answer": "执行职务与支援职务的做法叫做垂直分工",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "第4章　为什么要有下属 {#part0128_split_000.html#calibre_pb_1 .calibre2",
+    "chunk_id": "MBA轻松读_small_chunk_178"
+  },
+  {
+    "question": "什么是而行政则？",
+    "answer": "经营战略、人事、财务等思考赚钱方法、为执行提供业务支援、决定组织的方向性并管理工作实际流程的人",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第6章　理解组织构造，驱动组织运作 {#part0130_split_000.html#calibre_pb_1 .ca",
+    "chunk_id": "MBA轻松读_small_chunk_186"
+  },
+  {
+    "question": "什么是它既？",
+    "answer": "挥命令系统，同时也具有向各部分进行说明的责任",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第6章　理解组织构造，驱动组织运作 {#part0130_split_000.html#calibre_pb_1 .ca",
+    "chunk_id": "MBA轻松读_small_chunk_188"
+  },
+  {
+    "question": "什么是多样性？",
+    "answer": "不拘泥于对方的性别、国籍、年龄、宗教、是否残障或价值观有何不同等，灵活录用多样人才的想法",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第8章　新动向 {#part0132_split_000.html#calibre_pb_1 .calibre23}",
+    "chunk_id": "MBA轻松读_small_chunk_200"
+  },
+  {
+    "question": "什么是但这里则？",
+    "answer": "更加积极地灵活运用多样性",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第8章　新动向 {#part0132_split_000.html#calibre_pb_1 .calibre23}",
+    "chunk_id": "MBA轻松读_small_chunk_200"
+  },
+  {
+    "question": "[会计大体上可以包含哪些内容？",
+    "answer": "管理会计与财务会计两种]{.kindle-cn-bold}（严格来说还有专门针对税务局的\"税务会计\"，但因为其结构和财务会计基本相同所以在本书中不做介绍）",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "第1章　掌握管理会计的基本 {#part0141_split_000.html#calibre_pb_1 .calibr",
+    "chunk_id": "MBA轻松读_small_chunk_209"
+  },
+  {
+    "question": "KPI还包含哪些内容？",
+    "answer": "仅凭自己公司很难控制的指标，以及自己公司能够在一定程度上控制的指标两种",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "第2章　KPI的设定与活用 {#part0142_split_000.html#calibre_pb_1 .calibr",
+    "chunk_id": "MBA轻松读_small_chunk_218"
+  },
+  {
+    "question": "简单说就是将对于企业来说非常重要的因素[包含哪些内容？",
+    "answer": "\"财务\"\"顾客\"\"内部流程\"\"学习与成长\"四部分]{.kindle-cn-bold}，每一个都设定与之相对应的KPI对战略的实行和修正提供支援",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "第2章　KPI的设定与活用 {#part0142_split_000.html#calibre_pb_1 .calibr",
+    "chunk_id": "MBA轻松读_small_chunk_222"
+  },
+  {
+    "question": "一般将组织和员工包含哪些内容？",
+    "answer": "\"学校部门\"和\"教材出版部门\"，但BPR却将着眼点放在\"讲义\"\"调查\"\"教材执笔\"等作业如何进行上",
+    "qa_type": "framework",
+    "source_doc": "MBA轻松读",
+    "chapter": "第2章　KPI的设定与活用 {#part0142_split_000.html#calibre_pb_1 .calibr",
+    "chunk_id": "MBA轻松读_small_chunk_235"
+  },
+  {
+    "question": "什么是所谓贴现现金流量就？",
+    "answer": "这种说法没有见过一般就叫贴现",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第1章　决定事物价值的标准 {#part0156.html#calibre_pb_0 .kindle-cn-headin",
+    "chunk_id": "MBA轻松读_small_chunk_266"
+  },
+  {
+    "question": "什么是那么就？",
+    "answer": "每3年或5年后所残留的价值",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第4章　如何适应变化的商业价值 {#part0171.html#calibre_pb_0 .kindle-cn-head",
+    "chunk_id": "MBA轻松读_small_chunk_284"
+  },
+  {
+    "question": "什么是资产负债表（B/S、借贷对照表）就？",
+    "answer": "筹备租金及其使用方法",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第4章　如何适应变化的商业价值 {#part0171.html#calibre_pb_0 .kindle-cn-head",
+    "chunk_id": "MBA轻松读_small_chunk_288"
+  },
+  {
+    "question": "什么是]{.kindle-cn-bold}这？",
+    "answer": "以多元化经营取代强化某优势领域经营，导致投资效率降低，从而使计算价值降低（折价）",
+    "qa_type": "definition",
+    "source_doc": "MBA轻松读",
+    "chapter": "第6章　从金融视角看穿企业价值的本质 {#part0182.html#calibre_pb_0 .kindle-cn-h",
+    "chunk_id": "MBA轻松读_small_chunk_303"
+  },
+  {
+    "question": "什么是又继续解释：“OKR的O？",
+    "answer": "目标，英文是objective",
+    "qa_type": "definition",
+    "source_doc": "OKR工作法谷歌、领英等公司的高绩效秘籍",
+    "chapter": "第一章",
+    "chunk_id": "OKR工作法谷歌、领英等公司的高绩效秘籍_small_chunk_12"
+  },
+  {
+    "question": "什么是KR？",
+    "answer": "关键结果，英文是key results",
+    "qa_type": "definition",
+    "source_doc": "OKR工作法谷歌、领英等公司的高绩效秘籍",
+    "chapter": "第一章",
+    "chunk_id": "OKR工作法谷歌、领英等公司的高绩效秘籍_small_chunk_12"
+  },
+  {
+    "question": "这个包含哪些内容？",
+    "answer": "公司不同职能部门的人员",
+    "qa_type": "framework",
+    "source_doc": "OKR工作法谷歌、领英等公司的高绩效秘籍",
+    "chapter": "第四章",
+    "chunk_id": "OKR工作法谷歌、领英等公司的高绩效秘籍_small_chunk_40"
+  },
+  {
+    "question": "什么是[1] 本·拉莫尔特的业务？",
+    "answer": "导管理者如何明确目标并帮助他们在其最重要的目标上取得突破性进展，他指导过数十个组织的上百位管理人员",
+    "qa_type": "definition",
+    "source_doc": "OKR工作法谷歌、领英等公司的高绩效秘籍",
+    "chapter": "第五章",
+    "chunk_id": "OKR工作法谷歌、领英等公司的高绩效秘籍_small_chunk_47"
+  },
+  {
+    "question": "什么是也许我们应该将关键结果？",
+    "answer": "“确保出于技术原因丢失的主要潜在客户（年收入在10万美元以上）不超过3个”",
+    "qa_type": "definition",
+    "source_doc": "OKR工作法谷歌、领英等公司的高绩效秘籍",
+    "chapter": "第五章",
+    "chunk_id": "OKR工作法谷歌、领英等公司的高绩效秘籍_small_chunk_47"
+  },
+  {
+    "question": "什么是管理？",
+    "answer": "组织和协调资源以实现特定目标的过程",
+    "qa_type": "definition",
+    "source_doc": "test_document",
+    "chapter": "",
+    "chunk_id": "test_document_small_chunk_0"
+  },
+  {
+    "question": "帮助企业把业务划包含哪些内容？",
+    "answer": "“明星”、“现金牛”、“瘦狗”及“问号”四类",
+    "qa_type": "framework",
+    "source_doc": "《经济学人》熊彼特系列",
+    "chapter": "",
+    "chunk_id": "《经济学人》熊彼特系列_small_chunk_44"
+  },
+  {
+    "question": "顾客被包含哪些内容？",
+    "answer": "两批人，有的给赶到机舱后部的“放牛舱”，服务少得可怜",
+    "qa_type": "framework",
+    "source_doc": "《经济学人》熊彼特系列",
+    "chapter": "",
+    "chunk_id": "《经济学人》熊彼特系列_small_chunk_55"
+  },
+  {
+    "question": "营销人员包含哪些内容？",
+    "answer": "两种：一种是\"内部\"导向型，另一种是\"外部\"导向型",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第22章　定位素养 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_99"
+  },
+  {
+    "question": "什么是定位？",
+    "answer": "解决占有消费者心智资源的问题",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第22章　定位素养 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_111"
+  },
+  {
+    "question": "什么是品牌？",
+    "answer": "解决心智资源占有数量和质量的问题",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第22章　定位素养 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_111"
+  },
+  {
+    "question": "战略和小说或电影的情节有什么区别？",
+    "answer": "只等着有人给它们插上文字和音乐的翅膀",
+    "qa_type": "comparison",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第15章　战略和战术 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_198"
+  },
+  {
+    "question": "什么是并不？",
+    "answer": "智慧和天赋，而是指人人皆可达成的专心、决心和目标",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第8章　结论：管理者必须卓有成效 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_271"
+  },
+  {
+    "question": "也由于农民和城市消费者的特殊需求有什么区别？",
+    "answer": "他们自成一个独特的市场",
+    "qa_type": "comparison",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第4章　西尔斯公司的故事 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_293"
+  },
+  {
+    "question": "即大规模生产系统可包含哪些内容？",
+    "answer": "：\"旧式\"的大规模生产系统，也就是大规模生产同一种产品，以及\"新式\"的大规模生产系统，制造同一种零件，但却组装成不同的产品",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第9章　生产的原则 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_321"
+  },
+  {
+    "question": "什么是此处所谓的\"哲学\"？",
+    "answer": "申购时应该采用三联单）",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第11章　目标管理与自我控制 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_333"
+  },
+  {
+    "question": "要不就是将营销活动区包含哪些内容？",
+    "answer": "营销职能和销售职能，分设两位管理者，他们具有同等的地位，独立运作，但又密切合作",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第16章　企业需要哪一种结构 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_354"
+  },
+  {
+    "question": "什么是传统理论仍然将职能？",
+    "answer": "相关技能的组合，而且认为技能的相似性是职能主义的精髓和主要优点",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第17章　建立组织结构 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_362"
+  },
+  {
+    "question": "本书包含哪些内容？",
+    "answer": "\"管理篇\"\"个人篇\"和\"社会篇\"三部分",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第29章　未来的管理者 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_428"
+  },
+  {
+    "question": "将会引领21世纪出现一场和以往社会的变革有什么区别？",
+    "answer": "当福利国家时代已成为往事之后，\"企业家社会\"可能就会到来",
+    "qa_type": "comparison",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第29章　未来的管理者 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_429"
+  },
+  {
+    "question": "什么是他们通常？",
+    "answer": "有组织地完成所有销售活动",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　企业的宗旨和使命 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_450"
+  },
+  {
+    "question": "什么是创新？",
+    "answer": "一种使人力资源和物质资源拥有新的、更大的创造财富能力的工作",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　企业的宗旨和使命 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_452"
+  },
+  {
+    "question": "什么是它们把\"价格\"？",
+    "answer": "顾客为取得某一种东西或服务的所有权而要支付的金额，而产品为顾客所带来的东西却不再被提及了",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第12章　企业家战略 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_503"
+  },
+  {
+    "question": "什么是niche）？",
+    "answer": "蕴涵丰富市场机会但规模不大，别人不做的产品或服务市场（小而专的市场、特定市场）",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第12章　企业家战略 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_505"
+  },
+  {
+    "question": "什么是系统化的创新就？",
+    "answer": "要关注创新机遇的七大来源",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第20章　创新的原则 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_536"
+  },
+  {
+    "question": "什么是赢利性？",
+    "answer": "这种增长不仅是短期性的，而且是长期性的",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第26章　从分析到感知：新的世界观 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_578"
+  },
+  {
+    "question": "什么是可持续？",
+    "answer": "从长期来看企业必须满足利益相关方的需求以及整个社区和社会的需求",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第26章　从分析到感知：新的世界观 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_578"
+  },
+  {
+    "question": "什么是这么说并不？",
+    "answer": "企业必须向每一个顾客群体体现一成不变的形象",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　通过开发强势品牌实现增长 {#part0256.xhtml#heading_id_2 .p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_593"
+  },
+  {
+    "question": "什么是品牌道德？",
+    "answer": "企业对价值观的承诺，它是创造顾客信任的关键",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　通过开发强势品牌实现增长 {#part0256.xhtml#heading_id_2 .p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_593"
+  },
+  {
+    "question": "什么是合并？",
+    "answer": "两个企业决定结合成新的法人实体，是两个规模大致相当的企业的结合",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第6章　通过合并、收购、联盟和合资实现增长 {#part0301.xhtml#heading_id_2 .p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_626"
+  },
+  {
+    "question": "我们正生活在一个包含哪些内容？",
+    "answer": "跨国公司和全球化城市",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第8章　通过与政府和非政府组织合作实现增长 {#part0317.xhtml#heading_id_2 .p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_645"
+  },
+  {
+    "question": "这项任务通常包含哪些内容？",
+    "answer": "企业的业务开发部门负责，由总监级战略营销师和本地专家",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第8章　营销者如何管理以城市为中心的全球化经济 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_765"
+  },
+  {
+    "question": "什么是经营的原点？",
+    "answer": "\"调动员工积极性的方法\"，我论述了自己的观点",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "前言 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_834"
+  },
+  {
+    "question": "什么是按照字典上的解释？",
+    "answer": "：\"无机材料，在制造过程中受过高温处理的东西",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第2章　以心为本的经营 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_886"
+  },
+  {
+    "question": "什么是经营？",
+    "answer": "经营者倾注全部力量，为员工的幸福殚精竭虑",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第2章　以心为本的经营 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_887"
+  },
+  {
+    "question": "什么是利他心？",
+    "answer": "不只考虑自己的利益，就算做出自我牺牲，也要为对方尽力的那颗心，是作为人最美丽的心",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第8章　境由心造 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_898"
+  },
+  {
+    "question": "什么是[现金净流入？",
+    "answer": "在一定时期内流入公司的所有现金和流出公司的所有现金之间的差额",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　每家公司的本质都是一样的：每家公司都需要做好这四件事 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_928"
+  },
+  {
+    "question": "什么是坦诚？",
+    "answer": "人们表达真实的意见，而不是说他们认为团队成员应该说的话",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第9章　协同 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_949"
+  },
+  {
+    "question": "什么是\"一线经理\"？",
+    "answer": "管理的业务直接促进公司的产品或服务的开发、运营与销售的人，他们工作的影响范围远远小于你的工作",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第2章　从管理自我到管理他人 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_979"
+  },
+  {
+    "question": "\"这些问题会引发和上述的回应有什么区别？",
+    "answer": "能帮助一线经理聚焦于正确的工作",
+    "qa_type": "comparison",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　从管理他人到管理经理人员 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_987"
+  },
+  {
+    "question": "什么是成熟？",
+    "answer": "从多个角度对职责进行思考的能力",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第4章　从管理经理人员到管理职能部门 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_990"
+  },
+  {
+    "question": "什么是[答：]{.yanse}这？",
+    "answer": "找出业务中的各个相关因素，并理清它们的相互影响关系",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　从管理职能部门到事业部总经理 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1003"
+  },
+  {
+    "question": "什么是继任计划？",
+    "answer": "在领导梯队中培养各级高绩效人员，以保证每个领导层级在现在和将来都拥有足够的高绩效者，从而确保公司基业长青",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第10章　继任计划 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1038"
+  },
+  {
+    "question": "什么是继任？",
+    "answer": "人才，尤其是领导者的向上流动",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第10章　继任计划 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1040"
+  },
+  {
+    "question": "什么是我们坚持使用之前本章提出的定义：潜能？",
+    "answer": "一个人在将来能完成的工作",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第10章　继任计划 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1041"
+  },
+  {
+    "question": "这个职位和事业部副总经理有什么区别？",
+    "answer": "在领导技能、时间管理能力和工作理念方面接近事业部总经理，还包含了集团高管层级的某些因素",
+    "qa_type": "comparison",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第12章　职能主管的职业发展路径 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1050"
+  },
+  {
+    "question": "什么是第一类决策？",
+    "answer": "结果影响巨大、事关生死且不可逆的[重大决策]{.yanse}",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "模块5　决策机制：既要质量，更要速度 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1119"
+  },
+  {
+    "question": "什么是第二类决策？",
+    "answer": "结果影响不大、过程可逆、可灵活调整的[常规决策]{.yanse}",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "模块5　决策机制：既要质量，更要速度 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1119"
+  },
+  {
+    "question": "预测性、多维性、开放复杂性是\"不确定性\"和\"变化\"所具有的三个特征有什么区别？",
+    "answer": "也是我用来描述环境的关键词",
+    "qa_type": "comparison",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "模块6　组织文化：坚决反熵，始终创业 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1136"
+  },
+  {
+    "question": "什么是我把此？",
+    "answer": "组织思维原则，并坚持要求企业组织按照这个基准展开思考与工作",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第3章　获取持续成长的管理秘诀 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1148"
+  },
+  {
+    "question": "开放系统观点包含哪些内容？",
+    "answer": "两个核心内容：[第一，组织------环境]{.yanse}",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1160"
+  },
+  {
+    "question": "但它们都是包含哪些内容？",
+    "answer": "按职能划分的不同部门所",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1162"
+  },
+  {
+    "question": "什么是广义的心理契约？",
+    "answer": "存在于组织和成员间的一系列无形的、内隐的、不能书面化的期望，是在组织中各层级间、各成员间任何时候都广泛存在的没有正式书面规定的心理期望",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1171"
+  },
+  {
+    "question": "组织对雇员的义务的期望包含哪些内容？",
+    "answer": "守时、敬业、诚实、忠诚、爱护资产、体现组织形象、互助等7个方面，而雇员对组织义务的期望主要有：培训、公正、关怀、协商、信任、友善、理解、安全、一致性、薪资、福利和工作稳定等12个方面",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1172"
+  },
+  {
+    "question": "什么是·\"结果公平\"？",
+    "answer": "员工对所得结果（如报酬）公平性的感知",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1175"
+  },
+  {
+    "question": "什么是·\"程序公平\"？",
+    "answer": "员工对组织程序或办法的公平性的感知",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1175"
+  },
+  {
+    "question": "什么是·\"互动公平\"？",
+    "answer": "员工所感知到的人与人之间交往的质量，包括人际公平和信息公平",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第5章　激活组织的七项工作 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1175"
+  },
+  {
+    "question": "什么是有一颗星？",
+    "answer": "导着我的生命通过不可知的黑暗的",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第2章　组织新挑战 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1194"
+  },
+  {
+    "question": "什么是企业可持续发展？",
+    "answer": "激发人：激发人的主人翁意识，激发人内在成长的驱动力，激发人担当责任从而获得成就",
+    "qa_type": "definition",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第4章　组织新能力 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1216"
+  },
+  {
+    "question": "原青岛中心率先被拆包含哪些内容？",
+    "answer": "沂蒙、滨海、鲁西、胶东、中原五个特区，同时终端事业部、种禽事业部、养猪事业部、担保事业部、食品事业部均划归总部管理",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第4章　组织新能力 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1219"
+  },
+  {
+    "question": "三北中心撤包含哪些内容？",
+    "answer": "鲁西北、京津冀、东北、高唐和大象等区域单元",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第4章　组织新能力 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1219"
+  },
+  {
+    "question": "三大中心被划包含哪些内容？",
+    "answer": "25个经营单位，进一步划小考核单元",
+    "qa_type": "framework",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第4章　组织新能力 {.p1}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1219"
+  },
+  {
+    "question": "主体间互动的原则是什么？",
+    "answer": "，价值共创和价值共享",
+    "qa_type": "principle",
+    "source_doc": "世界管理学圣经大合集",
+    "chapter": "第六章　组织外协同 {.p2}",
+    "chunk_id": "世界管理学圣经大合集_small_chunk_1254"
+  },
+  {
+    "question": "什么是·团队利益为先？",
+    "answer": "你要为团队和公司着想，把个人利益放在团队之后",
+    "qa_type": "definition",
+    "source_doc": "关键跨越",
+    "chapter": "第4章　信任的基石：承担管理责任",
+    "chunk_id": "关键跨越_small_chunk_17"
+  },
+  {
+    "question": "管理者带领团队进行的复盘可以包含哪些内容？",
+    "answer": "两类：一类是仪式感比较强的专项复盘，例如战略客户的竞标经验总结、重要项目结项后的专题讨论、专项技术成果的回顾分享等",
+    "qa_type": "framework",
+    "source_doc": "关键跨越",
+    "chapter": "第12章　VUCA时代需要敏捷执行",
+    "chunk_id": "关键跨越_small_chunk_38"
+  },
+  {
+    "question": "专项复盘包含哪些内容？",
+    "answer": "还原事实、分析问题根因、制订行动计划“三部曲”",
+    "qa_type": "framework",
+    "source_doc": "关键跨越",
+    "chapter": "第13章　复盘让管理实现闭环",
+    "chunk_id": "关键跨越_small_chunk_40"
+  },
+  {
+    "question": "绩效考核包含哪些内容？",
+    "answer": "A、B、C三个档次，每个档次的绩效奖金差别在5000元左右",
+    "qa_type": "framework",
+    "source_doc": "华为管理法任正非的企业管理心得",
+    "chapter": "第二章",
+    "chunk_id": "华为管理法任正非的企业管理心得_small_chunk_12"
+  },
+  {
+    "question": "每个通道又包含哪些内容？",
+    "answer": "若干等级，只有连续3年绩效达到12分的员工，才有资格申请晋升到更高的一级，从而保证了优秀骨干被挖掘出来，并在公司中脱颖而出",
+    "qa_type": "framework",
+    "source_doc": "华为管理法任正非的企业管理心得",
+    "chapter": "第三章",
+    "chunk_id": "华为管理法任正非的企业管理心得_small_chunk_18"
+  },
+  {
+    "question": "什么是社会责任不？",
+    "answer": "以天下为己任，不是指“先天下之忧而忧，后天下之乐而乐”这种社会责任，我们说的社会责任是在企业内部，优秀的员工对组织目标的强烈责任心和使命感，大于个人成就感",
+    "qa_type": "definition",
+    "source_doc": "华为管理法任正非的企业管理心得",
+    "chapter": "第三章",
+    "chunk_id": "华为管理法任正非的企业管理心得_small_chunk_21"
+  },
+  {
+    "question": "什么是无为而治更多的？",
+    "answer": "管理者可以从日常管理事务中抽身出来，从而把主要的时间和精力投入到“务虚”中，包括研究公司的发展战略等长远性、全局性的问题",
+    "qa_type": "definition",
+    "source_doc": "华为管理法任正非的企业管理心得",
+    "chapter": "第十章",
+    "chunk_id": "华为管理法任正非的企业管理心得_small_chunk_58"
+  },
+  {
+    "question": "战略活动可包含哪些内容？",
+    "answer": "若干类型和模式，并称之为\"战略的推动力\"，也可称为\"战略模式\"",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业战略含义 {#text00014.html#sigil_toc_id_16 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_17"
+  },
+  {
+    "question": "\"战略模式\"可包含哪些内容？",
+    "answer": "五类：稳定型、反应型、先导型、探索型、创造型",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业战略含义 {#text00014.html#sigil_toc_id_16 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_17"
+  },
+  {
+    "question": "什么是明茨伯格主要？",
+    "answer": "通过公布企业的战略或战略意图，向对手宣布本企业的竞争意愿和决心，以及相应将采取的竞争性行动，从而对竞争对手形成一种威慑作用，阻止对手正在准备实施的、有可能对本企业产生不利影响",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业战略含义 {#text00014.html#sigil_toc_id_16 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_18"
+  },
+  {
+    "question": "什么是企业内部条件？",
+    "answer": "企业生存和发展的内部因素",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业内部条件分析 {#text00019.html#sigil_toc_id_18 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_23"
+  },
+  {
+    "question": "企业的资源通常可包含哪些内容？",
+    "answer": "有形资源和无形资源，具体如图4-1所示",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业内部条件分析 {#text00019.html#sigil_toc_id_18 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_23"
+  },
+  {
+    "question": "什么是企业的外部环境？",
+    "answer": "存在于企业之外、对企业的生存和发展产生决定性影响的各种因素的总和",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业内部条件分析 {#text00019.html#sigil_toc_id_18 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_25"
+  },
+  {
+    "question": "企业外部环境主要包含哪些内容？",
+    "answer": "一般环境因素和行业环境因素",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　企业内部条件分析 {#text00019.html#sigil_toc_id_18 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_25"
+  },
+  {
+    "question": "什么是法律因素主要？",
+    "answer": "对企业行为产生约束作用的各种法律和法规，例如，反不正当交易法、专利法、环境保护法等",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　企业外部环境分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_27"
+  },
+  {
+    "question": "什么是这里所指的政治因素主要？",
+    "answer": "国内政治环境、政治形势和政府的行政性行为等",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　企业外部环境分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_27"
+  },
+  {
+    "question": "其中政府的行政性行为包含哪些内容？",
+    "answer": "政府制定的产业政策、政府对某些行业的直接管理以及政府预算等",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　企业外部环境分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_27"
+  },
+  {
+    "question": "什么是行业价值链？",
+    "answer": "产品附加价值创造的不同阶段",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　企业外部环境分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_29"
+  },
+  {
+    "question": "什么是planning）？",
+    "answer": "依据企业外部环境和自身条件的状况及其变化来制定和实施战略，并根据对实施过程与结果的评价和反馈来调整，制定新战略的过程",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　企业外部环境分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_34"
+  },
+  {
+    "question": "什么是企业总体战略？",
+    "answer": "为实现企业总体目标，对企业未来发展的总方向所作的长期的、总体性的谋划",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　企业外部环境分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_34"
+  },
+  {
+    "question": "什么是单一经营发展战略？",
+    "answer": "以快于过去的增长速度来增加企业现有产品或劳务的销售额、利润额或市场占有率",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节 企业战略的类别 {#text00026.html#sigil_toc_id_1 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_37"
+  },
+  {
+    "question": "什么是规模经济？",
+    "answer": "一定量生产要素的投入和运作会给企业带来经济上的利益",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节 企业战略的类别 {#text00026.html#sigil_toc_id_1 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_37"
+  },
+  {
+    "question": "什么是无限责任公司？",
+    "answer": "由两人以上的股东所组成并且股东对公司的债务负连带无限责任的公司，简称无限公司",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节 从债务角度考察公司组织形式 {#text00052.html#sigil_toc_id_21 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_65"
+  },
+  {
+    "question": "什么是咨询公司？",
+    "answer": "以脑力劳动为主的服务型公司，它根据委托者的意向和要求，以自己的专门知识和经验向委托者提供建议，或者提供具体服务，并由此而向委托者收取咨询费",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节 从经营业务考察公司组织形式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_68"
+  },
+  {
+    "question": "专业公司是包含哪些内容？",
+    "answer": "同一行业，生产同类产品或同类零件，或工艺相同的企业联合",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节 从经营规模考察公司组织形式",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_70"
+  },
+  {
+    "question": "什么是国有公司就？",
+    "answer": "全部财产属于国家所有，是在国家统一计划指导下，由国家经营并实行独立核算的经济单位，按隶属关系可分为中央所属公司和地方所属公司",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节 从其他角度考察公司组织形式",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_71"
+  },
+  {
+    "question": "什么是合营公司？",
+    "answer": "国有企业与私人企业或集体企业联合成立的公司",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节 从其他角度考察公司组织形式",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_71"
+  },
+  {
+    "question": "可以包含哪些内容？",
+    "answer": "人合公司、资合公司和人资两合公司",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节 从其他角度考察公司组织形式",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_71"
+  },
+  {
+    "question": "组织管理划包含哪些内容？",
+    "answer": "若干个职能部门来进行便是一个必然的趋势",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节 公司组织结构的内容 {#text00079.html#sigil_toc_id_25 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_78"
+  },
+  {
+    "question": "什么是指挥系统？",
+    "answer": "组织中各阶层的每一个人均有上级，且每一个均须负责向上级报告",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节 公司组织结构的形式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_83"
+  },
+  {
+    "question": "什么是命令统一原则的含义？",
+    "answer": "组织中指挥系统的每一个人，只需对唯一的一位上级负责",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节 公司组织结构的形式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_83"
+  },
+  {
+    "question": "什么是赞同性职权？",
+    "answer": "直线主管的决策要获得多数参谋人员的支持，才能生效",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节 公司组织结构的设计",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_86"
+  },
+  {
+    "question": "什么是公司组织机构？",
+    "answer": "从事公司经营活动的决策、执行和监督的公司最高领导机构",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第九章　公司组织机构 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_88"
+  },
+  {
+    "question": "什么是一个公司的股东？",
+    "answer": "持有该公司股票的个人或组织",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第九章　公司组织机构 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_88"
+  },
+  {
+    "question": "什么是股东所拥有的管理权一般不？",
+    "answer": "股东直接管理，而是指股东通过董事会间接地参与对公司日常行政事务的领导和管理",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第九章　公司组织机构 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_89"
+  },
+  {
+    "question": "什么是表决受托人？",
+    "answer": "为股东实现表决权的代理人",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第九章　公司组织机构 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_93"
+  },
+  {
+    "question": "国内顾客市场按购买动机可包含哪些内容？",
+    "answer": "四种类型：消费者市场、生产者市场、中间商市场、非营利组织市场",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十章　营销环境 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_99"
+  },
+  {
+    "question": "大体上可包含哪些内容？",
+    "answer": "以下四种类型：愿望竞争者、属类竞争者、产品形式竞争者、品牌竞争者",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十章　营销环境 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_100"
+  },
+  {
+    "question": "企业所面临的公众包含哪些内容？",
+    "answer": "融资公众、媒介公众、政府公众、社团公众、社区公众、一般公众、内部公众",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十章　营销环境 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_101"
+  },
+  {
+    "question": "什么是市场竞争策略？",
+    "answer": "企业依据自己在市场上的地位，为实现竞争战略和适应竞争形势而采用的具体行动方式",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_108"
+  },
+  {
+    "question": "大致可包含哪些内容？",
+    "answer": "市场领先者、市场挑战者、市场追随者和市场补缺者四类",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_110"
+  },
+  {
+    "question": "什么是市场挑战者？",
+    "answer": "那些在市场上居于次要地位的企业，它们不甘目前的地位，通过对市场领先者或其他竞争对手的挑战与攻击，来提高自己的市场份额和市场竞争地位，甚至拟取代市场领先者的地位",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_111"
+  },
+  {
+    "question": "什么是总成本领先策略？",
+    "answer": "企业尽可能降低自己的生产和经营成本，在同行业中取得最低的生产成本和营销成本优势",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_111"
+  },
+  {
+    "question": "什么是迂回进攻？",
+    "answer": "避免任何的正面冲突，绕过对手，进攻对手没有设防或不可能设防的地方",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_115"
+  },
+  {
+    "question": "什么是包围进攻？",
+    "answer": "同时向竞争对手的正面、侧面及后方发起全面进攻，具体地说就是向市场提供比竞争对手种类齐全的产品，使得购买者更倾向于购买进攻者的产品",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_115"
+  },
+  {
+    "question": "什么是产品策略？",
+    "answer": "企业制定经营战略时，首先要明确企业能提供什么样的产品和服务去满足消费者的要求，也就是要解决产品策略问题",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_118"
+  },
+  {
+    "question": "什么是产品？",
+    "answer": "为留意、获取、使用或消费以满足某种欲望和需要而提供给市场的一切东西(菲利普·科特勒)",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_119"
+  },
+  {
+    "question": "什么是产品组合的深度？",
+    "answer": "产品线中每一产品有多少品种",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_122"
+  },
+  {
+    "question": "什么是(1)产品引进期？",
+    "answer": "新产品刚刚投放市场，市场对此新产品尚未了解和认可的阶段",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十一章　营销策略 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_125"
+  },
+  {
+    "question": "什么是Management）的过程？",
+    "answer": "顾客获得服务前所必经的过程",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_147"
+  },
+  {
+    "question": "什么是顾客保留？",
+    "answer": "通过持续地、积极地与顾客建立长期关系以维持和与保留现有顾客，并取得稳定收入",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_148"
+  },
+  {
+    "question": "什么是（3）顾客推荐（Referrals）？",
+    "answer": "老顾客通过对产品的了解和使用以及和其他产品的对比，对公司产品产生了发自内心的喜爱，并由此而导致了对公司产品的品牌忠诚",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_149"
+  },
+  {
+    "question": "什么是一般？",
+    "answer": "营销过程中采取的不同的方式方法",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_155"
+  },
+  {
+    "question": "什么是数据库营销？",
+    "answer": "企业通过收集和积累会员（用户或消费者）信息，经过分析筛选后有针对性地来用电子邮件、短信、电话、信件等方式进行客户深度挖掘与关系维护的营销方式",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_155"
+  },
+  {
+    "question": "什么是数据挖掘？",
+    "answer": "从数据库的大量数据中揭示出隐含的、先前未知的并有潜在价值信息的非平凡过程",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_157"
+  },
+  {
+    "question": "利用数据挖掘进行数据分析常用的方法包含哪些内容？",
+    "answer": "分类、回归分析、聚类、关联规则、特征、变化和偏差分析、Web页挖掘等，它们分别从不同的角度对数据进行挖掘",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_157"
+  },
+  {
+    "question": "什么是这些促销策略？",
+    "answer": "集中全力直接针对目标市场大量做广告",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十二章　市场营销理论与模式 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_167"
+  },
+  {
+    "question": "什么是销学家菲利浦·科特勒认为：\"一条分销通路？",
+    "answer": "某种货物或劳务从生产者向消费者移动时取得这种货物或劳务的所有权或帮助转移其所有权的所有企业和个人",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_172"
+  },
+  {
+    "question": "分销通路成员的活动包含哪些内容？",
+    "answer": "实物转移、所有权、接洽、配合、促销、谈判、资金、风险承担、订货和付款等",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_174"
+  },
+  {
+    "question": "什么是所有权流？",
+    "answer": "货物所有权从一个分销成员手中到另一个分销成员手中的转移过程",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_175"
+  },
+  {
+    "question": "什么是实物流？",
+    "answer": "通过有效地安排商品的仓储、管理和转移，使商品在需要的时间到达需要的地点的经营活动",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_175"
+  },
+  {
+    "question": "什么是谈判？",
+    "answer": "为了转移所供物品的所有权，而就其价格及其他有关条件进行协商，达成最后协议的过程",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_176"
+  },
+  {
+    "question": "分销通路的功能包含哪些内容？",
+    "answer": "五个方面：整理、大量分销、联系顾客、信用和市场调查",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_177"
+  },
+  {
+    "question": "什么是通路的宽度？",
+    "answer": "通路的每一层次中使用同种类型中间商的数目",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_180"
+  },
+  {
+    "question": "什么是批发？",
+    "answer": "一切将物品或服务销售给为了转卖或者商业用途而进行购买或个人的活动",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_189"
+  },
+  {
+    "question": "什么是商人批发商？",
+    "answer": "自己进货，取得商品所有权后再批发售出的商业企业",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十三章　营销通路 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_189"
+  },
+  {
+    "question": "什么是这里所说的客户？",
+    "answer": "\"接受产品的企业或个人\"",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十四章　客户管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_199"
+  },
+  {
+    "question": "什么是客户满意就？",
+    "answer": "外部客户满意，客户满意的质量战略，其立足点也是针对外部客户的",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十四章　客户管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_200"
+  },
+  {
+    "question": "什么是中间客户？",
+    "answer": "处于产品流转链中间的客户",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十四章　客户管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_200"
+  },
+  {
+    "question": "什么是现实客户？",
+    "answer": "已经成为客户的企业或个人",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十四章　客户管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_200"
+  },
+  {
+    "question": "什么是潜在客户？",
+    "answer": "尚未成为但可能成为客户的企业或个人，是企业争取的对象，是质量战略关注的重点",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十四章　客户管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_201"
+  },
+  {
+    "question": "什么是精益生产？",
+    "answer": "用最少工作，创造价值",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十五章　生产管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_213"
+  },
+  {
+    "question": "什么是\"一个流\"？",
+    "answer": "产品在生产时，每个工序只有一个半成品",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十五章　生产管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_218"
+  },
+  {
+    "question": "什么是单件流？",
+    "answer": "一种状态，在这种状态下，产品一次一件地完成整个流程，而速率则是由顾客需求决定的",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十五章　生产管理 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_222"
+  },
+  {
+    "question": "什么是质量管理？",
+    "answer": "设定质量计划并为完成此计划进行的一切活动",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_240"
+  },
+  {
+    "question": "并且质量经营包含哪些内容？",
+    "answer": "质量保证和质量管理所",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_241"
+  },
+  {
+    "question": "什么是免检？",
+    "answer": "如果可以得到由有资格的单位进行过检验的可靠性资料（如合格证、检验报告等），就可以不需检验",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_244"
+  },
+  {
+    "question": "什么是自检？",
+    "answer": "由作业者根据规定的规则对该工作进行的检验",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_246"
+  },
+  {
+    "question": "什么是主要？",
+    "answer": "应用统计分析技术对生产过程进行实时监控，科学地区分出生产过程中产品质量的随机波动与异常波动，从而对生产过程的异常趋势提出预警，以便生产管理人员及时采取措施消除异常，恢复过程的稳定，从而达到提高和控制质量的目的",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_246"
+  },
+  {
+    "question": "波动包含哪些内容？",
+    "answer": "两种：正常波动和异常波动，或称为偶然误差和系统误差",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_249"
+  },
+  {
+    "question": "所以SPC的主要内容包含哪些内容？",
+    "answer": "计数值与计量值两种，所涉及的内容有：抽样检验、数据整理、各种图形分析（状况）、制程分析（原因）、改善监控等",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_250"
+  },
+  {
+    "question": "对相关程度还可以进一步地细包含哪些内容？",
+    "answer": "强相关、一般相关和弱相关几种关系，并给以标度值来表达相关程度",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第十六章　质量控制 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_263"
+  },
+  {
+    "question": "什么是全员安全管理？",
+    "answer": "全体员工参加安全管理",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　生产安全事故防范 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_286"
+  },
+  {
+    "question": "什么是全方位安全管理？",
+    "answer": "分散在各部门、各层面、各空间的安全职能充分发挥起来，都对安全施工负责",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　生产安全事故防范 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_287"
+  },
+  {
+    "question": "防爆电器包含哪些内容？",
+    "answer": "隔爆型、增安型、本质安全型等种类，本质安全型电器设备的特征是其全部电路均为本质安全电路，即在正常工作或规定的故障状态下产生的电火花和热效应均不能点燃规定的爆炸性混合物的电路",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　生产安全事故防范 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_287"
+  },
+  {
+    "question": "什么是本质安全？",
+    "answer": "通过设计等手段使生产设备或生产系统本身具有安全性，即使在误操作或发生故障的情况下也不会造成事故的功能",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　生产安全事故防范 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_288"
+  },
+  {
+    "question": "什么是业务量？",
+    "answer": "企业的生产经营活动水平的标志量",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　整体规划：基于企业的目标利润 {#text00118.html#sigil_toc_id_5 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_290"
+  },
+  {
+    "question": "什么是成本性态？",
+    "answer": "成本总额对业务量的依存关系",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　整体规划：基于企业的目标利润 {#text00118.html#sigil_toc_id_5 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_290"
+  },
+  {
+    "question": "大体上可以包含哪些内容？",
+    "answer": "三种：固定成本、变动成本和混合成本",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　整体规划：基于企业的目标利润 {#text00118.html#sigil_toc_id_5 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_290"
+  },
+  {
+    "question": "什么是财务预测？",
+    "answer": "估计企业未来的融资需求",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　财务预测：基于未来的融资需求 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_297"
+  },
+  {
+    "question": "什么是短期预算？",
+    "answer": "年度预算，或者时间更短的季度或月度预算，如直接材料预算、现金预算等",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　财务预算：基于系统的预算体系 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_301"
+  },
+  {
+    "question": "什么是总预算？",
+    "answer": "预计损益表、资产负债表和财务状况变动表，它们反映企业的总体状况，是各种专门预算的综合",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　财务预算：基于系统的预算体系 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_301"
+  },
+  {
+    "question": "什么是专门预算？",
+    "answer": "其他反映企业某一方面经济活动的预算",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　财务预算：基于系统的预算体系 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_301"
+  },
+  {
+    "question": "可划包含哪些内容？",
+    "answer": "稳定型投资战略、扩张型投资战略、紧缩型投资战略和混合型投资战略",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　财务预算：基于系统的预算体系 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_303"
+  },
+  {
+    "question": "什么是混合型投资战略？",
+    "answer": "企业在一个战略时期内同时采取稳定、扩张、紧缩性等几种战略，多管齐下，全面出击",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　投资分析 {#text00128.html#sigil_toc_id_10 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_304"
+  },
+  {
+    "question": "什么是战略环境分析？",
+    "answer": "对制定投资战略时面临的外部环境和内部条件进行分析，从而知内知外，寻求机会，明确风险，找出优势和劣势",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　投资分析 {#text00128.html#sigil_toc_id_10 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_305"
+  },
+  {
+    "question": "内部环境因素包含哪些内容？",
+    "answer": "企业发展的最大能力与潜力、生产设备状况及其适用性、资金规模及其配置情况、经济效益以及人员素质和组织结构的状况",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　投资分析 {#text00128.html#sigil_toc_id_10 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_305"
+  },
+  {
+    "question": "一般可以区包含哪些内容？",
+    "answer": "三种，即配合型筹资政策、激进型筹资政策和稳健型筹资政策",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　筹资 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_309"
+  },
+  {
+    "question": "什么是筹集资金的方式？",
+    "answer": "企业筹集资金所采取的具体形式，体现资金的属性",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　筹资 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_311"
+  },
+  {
+    "question": "什么是可转换债券？",
+    "answer": "可以被持有人转换为普通股的债券或优先股",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　筹资 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_312"
+  },
+  {
+    "question": "什么是资金成本就？",
+    "answer": "企业为筹措和使用资金而付出的代价",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　筹资 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_313"
+  },
+  {
+    "question": "信息系统包含哪些内容？",
+    "answer": "编制责任预算、核算预算的执行情况和分析评价、报告业绩三个部分",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　成本控制 {#text00135.html#sigil_toc_id_13 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_318"
+  },
+  {
+    "question": "什么是保本点？",
+    "answer": "企业收入和成本相等的经营状态，是边际贡献等于固定成本时企业所处的既不盈利又不亏损的状态",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　成本分析 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_322"
+  },
+  {
+    "question": "某项财务指标P是包含哪些内容？",
+    "answer": "A、B、C三大因素的乘积",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　财务分析的方法 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_341"
+  },
+  {
+    "question": "什么是所谓沟通？",
+    "answer": "将某一信息（或意思）传递给客体或对象，以期取得客体作出相应反应效果的过程",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二十二章　新时代沟通 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_347"
+  },
+  {
+    "question": "什么是\"走动管理\"？",
+    "answer": "企业管理者要经常到所属各车间、各部门走走、看看、听听、问问，即要在走动中对企业进行管理，以便于提高企业的工作效率",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二十四章　企业内部沟通 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_370"
+  },
+  {
+    "question": "什么是\"冲突主要？",
+    "answer": "两个人或两个团体的目标互不相容或互相排斥，从而产生心理上的矛盾\"",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二十五章　冲突协调与沟通 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_372"
+  },
+  {
+    "question": "具有战略性的理性冲突的对策包含哪些内容？",
+    "answer": "两种是大家比较熟悉的和常用的：相互威胁的\"胆小鬼\"对策和威胁与允诺的\"囚犯的困境\"",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二十五章　冲突协调与沟通 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_382"
+  },
+  {
+    "question": "什么是所以此处所？",
+    "answer": "企业所需的有利于企业发展的\"优秀人才\"不足",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　培训理念 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_412"
+  },
+  {
+    "question": "这类模式可包含哪些内容？",
+    "answer": "五个阶段：分析培训需求、设计培训课程、制定培训课程、实施培训、评价培训",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第四节　职业生涯管理与培训 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_416"
+  },
+  {
+    "question": "然后将其划包含哪些内容？",
+    "answer": "可管理的职能性目标，以供职能部门的职能人员在各自的工作过程中遵照执行......因此，系统培训模式既反映了一般性的战略管理过程，又对这一过程起到了促进作用",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节　培训模式 {#text00170.html#sigil_toc_id_11 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_418"
+  },
+  {
+    "question": "咨询过程可划包含哪些内容？",
+    "answer": "几个阶段：获准进入、调查与分析、完成、退出",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节　培训模式 {#text00170.html#sigil_toc_id_11 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_424"
+  },
+  {
+    "question": "管理学院的研究人员按等级水平将培训活动划包含哪些内容？",
+    "answer": "三个阶段，尽管其研究内容的说明性要强于实效性",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节　培训模式 {#text00170.html#sigil_toc_id_11 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_425"
+  },
+  {
+    "question": "并认为组织中的这类活动可按其等级水平包含哪些内容？",
+    "answer": "三个阶段：离散阶段、整合阶段、聚焦阶段",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节　培训模式 {#text00170.html#sigil_toc_id_11 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_425"
+  },
+  {
+    "question": "什么是薪酬？",
+    "answer": "员工个人获得的以工资、奖金及以金钱或实物形态支付的经济收入、有形服务和福利等",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第五节　培训模式 {#text00170.html#sigil_toc_id_11 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_444"
+  },
+  {
+    "question": "什么是外在报酬？",
+    "answer": "员工因受聘用而获得的各种形式的收入，包括薪水、奖金、福利、津贴、股票期权及以各种间接货币形式支付的福利等",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　薪酬概述 {#text00174.html#sigil_toc_id_15 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_445"
+  },
+  {
+    "question": "什么是福利薪酬主要？",
+    "answer": "企业为员工提供的各种与工作和生活相关的物质补偿和服务形式，包括：员工法定福利、集体福利和个人福利等",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节　薪酬概述 {#text00174.html#sigil_toc_id_15 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_445"
+  },
+  {
+    "question": "可将员工绩效包含哪些内容？",
+    "answer": "等级，将技能工资与技能等级、不同绩效水平下的工资率相结合，从而构成表28-2的模式",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_447"
+  },
+  {
+    "question": "什么是任职资格？",
+    "answer": "员工承担某职位或职种所必须具备的条件和能力，员工任职资格等级的高低取决于所具备的条件与能力水平的高低",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_449"
+  },
+  {
+    "question": "管理服务职类的人力资源开发职种可划包含哪些内容？",
+    "answer": "G、M、J、C四个任职资格等级，可以对这四个级别进行精确的能力界定",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_449"
+  },
+  {
+    "question": "年薪制确定的原则是什么？",
+    "answer": "一定的原则，如图28-15所示",
+    "qa_type": "principle",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_450"
+  },
+  {
+    "question": "什么是年薪制？",
+    "answer": "通过绩效年薪来实现对经营者的有效激励，它的前提是企业能够控制企业经营的绩效",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_451"
+  },
+  {
+    "question": "什么是高管层的绩效主要？",
+    "answer": "高管层在一定时期内完成的工作数量、质量、效益及对企业长期发展的贡献",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_452"
+  },
+  {
+    "question": "市场指标包含哪些内容？",
+    "answer": "市场占有率、销售增长率、顾客满意度及创新能力指标等",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_452"
+  },
+  {
+    "question": "高管层绩效评价系统包含哪些内容？",
+    "answer": "两个对象：企业本身和企业高管层",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节　薪酬模式 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_452"
+  },
+  {
+    "question": "企业福利又可包含哪些内容？",
+    "answer": "企业兴办的各种集体福利和企业为员工及其家庭所提供的实物和服务等福利待遇",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　福利管理 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_453"
+  },
+  {
+    "question": "什么是员工福利的均等性？",
+    "answer": "履行了劳动义务的本企业员工均有享受各种企业福利的平等权利",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　福利管理 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_454"
+  },
+  {
+    "question": "员工福利可包含哪些内容？",
+    "answer": "集体福利和个人福利两种基本形式，内容有所不同",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　福利管理 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_454"
+  },
+  {
+    "question": "促使健康福利成本上升的原因包含哪些内容？",
+    "answer": "三个：一是项目不断增加，在一些发达国家，健康保险除了日常的疾病治疗以外，还包括健康护理、牙科及视力保健等众多项目",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　福利管理 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_455"
+  },
+  {
+    "question": "什么是社会津贴？",
+    "answer": "国家为了保证某项政策和发展计划的实施，对法定范围内的公民提供一定数量的收入补助，目的在于协调不同社会群体之间的利益关系，均衡劳动者收入之间的差距",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　福利管理 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_457"
+  },
+  {
+    "question": "什么是社会服务？",
+    "answer": "国家通过社会组织兴办的各种社会福利事业和福利项目，为全体公民提供的一种普遍性和公平性的服务",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三节　福利管理 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_457"
+  },
+  {
+    "question": "双因素理论认为引起人们工作动机的因素包含哪些内容？",
+    "answer": "两个：一是保健因素，二是激励因素（如图29-2所示）",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二十九章　员工激励 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_470"
+  },
+  {
+    "question": "巴斯夫公司的原则是什么？",
+    "answer": "：员工的工资收入必须看他的工作表现而定",
+    "qa_type": "principle",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二十九章　员工激励 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_480"
+  },
+  {
+    "question": "什么是的涵养？",
+    "answer": "自己用来与社会配合发展的三种基本元素所构成的",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三十章　谁都能干总经理吗 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_485"
+  },
+  {
+    "question": "决策可包含哪些内容？",
+    "answer": "确定型决策、风险型决策和不确定型决策",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三十一章　管理决策 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_529"
+  },
+  {
+    "question": "什么是决策的\"硬\"技术？",
+    "answer": "建立在数学模型基础上，运用电子计算机辅助决策的方法",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三十一章　管理决策 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_530"
+  },
+  {
+    "question": "什么是决策的\"软\"技术？",
+    "answer": "建立在心理学、社会学、行为科学等基础上的\"专家法\"，即\"专家创造力技术\"",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第三十一章　管理决策 {style=\"text-align: center;\"}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_531"
+  },
+  {
+    "question": "可以把权力包含哪些内容？",
+    "answer": "两大类型，即个人权力和职位权力",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第一节 总经理的权限 {#text00194.html#sigil_toc_id_1 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_544"
+  },
+  {
+    "question": "什么是权力和权威通常？",
+    "answer": "管理者对被管理者的综合的影响力，而这种影响潜力的大小，在很大程度上还取决于被管理者对管理者权力的感知",
+    "qa_type": "definition",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节 总经理的权力运用 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_547"
+  },
+  {
+    "question": "员工一般包含哪些内容？",
+    "answer": "四类：将帅型、士兵型、黑马型、特殊型，对他们委派工作时也要掌握不同的技巧（如表32-1）",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第六节 有效授权 {#text00211.html#sigil_toc_id_13 .center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_562"
+  },
+  {
+    "question": "生产线包含哪些内容？",
+    "answer": "165个自我管理的团队所",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第九节 授权工作中的问题 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_576"
+  },
+  {
+    "question": "然后再把它们包含哪些内容？",
+    "answer": "短期的和长远的，个人的和事业的",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节 经理人时间管理透视 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_585"
+  },
+  {
+    "question": "如果档案柜里的文件只被包含哪些内容？",
+    "answer": "几大类的话，在大的类别中再细分，使之更易管理是个绝妙的主意",
+    "qa_type": "framework",
+    "source_doc": "哈佛商学院管理与MBA案例全书",
+    "chapter": "第二节 经理人时间管理透视 {.center}",
+    "chunk_id": "哈佛商学院管理与MBA案例全书_small_chunk_595"
+  },
+  {
+    "question": "他们创建了一部自己和未来所有领袖都的原则是什么？",
+    "answer": "的宪法，他们致力于建立国家，他们抛弃明君的模式，采取了建筑师的方法",
+    "qa_type": "principle",
+    "source_doc": "基业长青",
+    "chapter": "8 自家长成的经理人",
+    "chunk_id": "基业长青_small_chunk_53"
+  },
+  {
+    "question": "什么是我们？",
+    "answer": "真正核心的价值，如果列出的核心价值超过五六个，你列出的很可能不只是核心要项",
+    "qa_type": "definition",
+    "source_doc": "基业长青",
+    "chapter": "8　自家长成的经理人",
+    "chunk_id": "基业长青_small_chunk_107"
+  },
+  {
+    "question": "什么是制定竞争战略？",
+    "answer": "将企业放在环境里分析",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "第一部分 基本分析技巧",
+    "chunk_id": "竞争战略_small_chunk_6"
+  },
+  {
+    "question": "什么是我们把行业？",
+    "answer": "“由生产彼此可以替代的产品的企业组成的集合”",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "01 行业的结构化分析",
+    "chunk_id": "竞争战略_small_chunk_8"
+  },
+  {
+    "question": "我们把行业定义为“包含哪些内容？",
+    "answer": "生产彼此可以替代的产品的企业",
+    "qa_type": "framework",
+    "source_doc": "竞争战略",
+    "chapter": "01 行业的结构化分析",
+    "chunk_id": "竞争战略_small_chunk_8"
+  },
+  {
+    "question": "什么是转换成本？",
+    "answer": "买方从某个供应商转到另一个供应商处购买产品所需要一次性承担的成本",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "01 行业的结构化分析",
+    "chunk_id": "竞争战略_small_chunk_16"
+  },
+  {
+    "question": "什么是盲点？",
+    "answer": "竞争企业忽略的重要事件（比如战略举措）、错误的认识或者没能及时意识到的情况等",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "03 竞争对手分析框架",
+    "chunk_id": "竞争战略_small_chunk_42"
+  },
+  {
+    "question": "什么是成长中的行业？",
+    "answer": "其总规模在增长的行业",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "03 竞争对手分析框架",
+    "chunk_id": "竞争战略_small_chunk_58"
+  },
+  {
+    "question": "什么是本地监管？",
+    "answer": "强迫企业遵守本地化规定，要求企业屈尊融入当地的政治氛围",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "09 分散型行业的竞争战略",
+    "chunk_id": "竞争战略_small_chunk_82"
+  },
+  {
+    "question": "什么是具体来说？",
+    "answer": "，在分散型行业的特定环境下实现总成本战略、差异化战略和集中战略，详见第2章",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "09 分散型行业的竞争战略",
+    "chunk_id": "竞争战略_small_chunk_92"
+  },
+  {
+    "question": "什么是这些分销商将自己？",
+    "answer": "“金属服务中心”，完成简单的制造操作，为客户提供大量的建议，而这些服务以往不可能被客户享有",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "09 分散型行业的竞争战略",
+    "chunk_id": "竞争战略_small_chunk_93"
+  },
+  {
+    "question": "什么是新兴行业？",
+    "answer": "由技术创新、相对成本关系、新的消费者需求或者其他有可能催生新产品或者服务商机的经济和社会变革推动的新成立或者重生的行业",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "09 分散型行业的竞争战略",
+    "chunk_id": "竞争战略_small_chunk_102"
+  },
+  {
+    "question": "第一类包含哪些内容？",
+    "answer": "协作开展全球化竞争的企业",
+    "qa_type": "framework",
+    "source_doc": "竞争战略",
+    "chapter": "10 新兴行业的竞争战略",
+    "chunk_id": "竞争战略_small_chunk_110"
+  },
+  {
+    "question": "什么是垂直一体化？",
+    "answer": "将技术要求完全不同的生产、分销、销售或其他经济活动综合起来，在一个企业的控制范围内实现的过程",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "14 垂直一体化的战略分析",
+    "chunk_id": "竞争战略_small_chunk_118"
+  },
+  {
+    "question": "什么是否使用锥形一体化的决策的影响（锥形一体化？",
+    "answer": "某些职能由企业自行完成，某些职能实施外包），即企业是否完全实施一体化",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "14 垂直一体化的战略分析",
+    "chunk_id": "竞争战略_small_chunk_119"
+  },
+  {
+    "question": "什么是准一体化？",
+    "answer": "利用债务或者股权投资等方式在垂直相关的企业之间建立联盟，而无须全权所有",
+    "qa_type": "definition",
+    "source_doc": "竞争战略",
+    "chapter": "14 垂直一体化的战略分析",
+    "chunk_id": "竞争战略_small_chunk_119"
+  },
+  {
+    "question": "什么是在工作或个人生活中取得了非凡成就或生活被？",
+    "answer": "“回报”和“振奋人心”的人非常清楚：对他们来说，什么是重要的事情，以及这些事为什么是重要的，他们通过努力会实现什么价值",
+    "qa_type": "definition",
+    "source_doc": "管理思维：破解管理难题，引爆团队执行力",
+    "chapter": "第一章",
+    "chunk_id": "管理思维：破解管理难题，引爆团队执行力_small_chunk_5"
+  },
+  {
+    "question": "什么是”本质上的问题也就是你工作？",
+    "answer": "什么，你不愿意放弃什么",
+    "qa_type": "definition",
+    "source_doc": "管理思维：破解管理难题，引爆团队执行力",
+    "chapter": "第二章",
+    "chunk_id": "管理思维：破解管理难题，引爆团队执行力_small_chunk_18"
+  },
+  {
+    "question": "之前的问题包含哪些内容？",
+    "answer": "两个目的：首先，它们帮助你了解对别人来说重要的事情，以便你能帮助他们",
+    "qa_type": "framework",
+    "source_doc": "管理思维：破解管理难题，引爆团队执行力",
+    "chapter": "第三章",
+    "chunk_id": "管理思维：破解管理难题，引爆团队执行力_small_chunk_26"
+  },
+  {
+    "question": "什么是梅利亚姆·韦伯斯特将说服某人？",
+    "answer": "：在持续努力后，通过逻辑认证或争论让某人做某事，并让某人相信某事",
+    "qa_type": "definition",
+    "source_doc": "管理思维：破解管理难题，引爆团队执行力",
+    "chapter": "第四章",
+    "chunk_id": "管理思维：破解管理难题，引爆团队执行力_small_chunk_29"
+  },
+  {
+    "question": "什么是1%的规则？",
+    "answer": "：面对任何事情，每天做好1%，在72天内就可以提高100%",
+    "qa_type": "definition",
+    "source_doc": "管理思维：破解管理难题，引爆团队执行力",
+    "chapter": "第五章",
+    "chunk_id": "管理思维：破解管理难题，引爆团队执行力_small_chunk_42"
+  },
+  {
+    "question": "什么是具体？",
+    "answer": "美国的企业和公共服务机构",
+    "qa_type": "definition",
+    "source_doc": "认识管理",
+    "chapter": "第39章　管理组织的结论",
+    "chunk_id": "认识管理_small_chunk_14"
+  },
+  {
+    "question": "什么是强调科学管理？",
+    "answer": "一场思想革命，主张以科学取代经验，效率与人性统一，劳资合作共创利润，代表作有《科学管理原理》（The Principles of Scientific Management）",
+    "qa_type": "definition",
+    "source_doc": "认识管理",
+    "chapter": "第1章　导论：管理和管理者",
+    "chunk_id": "认识管理_small_chunk_17"
+  },
+  {
+    "question": "管理工商企业或公共服务机构和管理自己的财产有什么区别？",
+    "answer": "也不同于经营一家小诊所或个人律所",
+    "qa_type": "comparison",
+    "source_doc": "认识管理",
+    "chapter": "第1章　导论：管理和管理者",
+    "chunk_id": "认识管理_small_chunk_17"
+  },
+  {
+    "question": "什么是管理者被？",
+    "answer": "“对他人的工作负有责任”之人",
+    "qa_type": "definition",
+    "source_doc": "认识管理",
+    "chapter": "第1章　导论：管理和管理者",
+    "chunk_id": "认识管理_small_chunk_21"
+  },
+  {
+    "question": "什么是传统上把管理者？",
+    "answer": "对他人的工作负有责任之人，强调的是次要的而不是主要的特征",
+    "qa_type": "definition",
+    "source_doc": "认识管理",
+    "chapter": "第1章　导论：管理和管理者",
+    "chunk_id": "认识管理_small_chunk_24"
+  },
+  {
+    "question": "管理者被包含哪些内容？",
+    "answer": "两个群体，导致做自己的工作之人，相比对他人的工作负有责任之人具有明显的劣势，强调的重点仍是权力和权威，而不是责任和贡献",
+    "qa_type": "framework",
+    "source_doc": "认识管理",
+    "chapter": "第1章　导论：管理和管理者",
+    "chunk_id": "认识管理_small_chunk_24"
+  },
+  {
+    "question": "有人将管理者的工作划包含哪些内容？",
+    "answer": "计划、组织、整合、评估、人员开发",
+    "qa_type": "framework",
+    "source_doc": "认识管理",
+    "chapter": "第1章　导论：管理和管理者",
+    "chunk_id": "认识管理_small_chunk_24"
+  },
+  {
+    "question": "什么是[4] 此处？",
+    "answer": "亨利·福特秉持的“薄利多销”理念，1908年大批量生产销售便宜的福特T型车，快速占领市场",
+    "qa_type": "definition",
+    "source_doc": "认识管理",
+    "chapter": "第5章　企业的宗旨和使命",
+    "chunk_id": "认识管理_small_chunk_39"
+  },
+  {
+    "question": "最终目标是确定企业应该在长期内努力创造的和以往的新业务、新技术和新市场有什么区别？",
+    "answer": "但这项工作始于问题“当前的业务是什么”",
+    "qa_type": "comparison",
+    "source_doc": "认识管理",
+    "chapter": "第8章　战略规划：企业家技能",
+    "chunk_id": "认识管理_small_chunk_55"
+  },
+  {
+    "question": "区别很可能在于工作和娱乐有什么区别？",
+    "answer": "是一种非人格化的客观活动",
+    "qa_type": "comparison",
+    "source_doc": "认识管理",
+    "chapter": "第13章　新现实",
+    "chunk_id": "认识管理_small_chunk_69"
+  },
+  {
+    "question": "什么是智人[1]并不能完全被？",
+    "answer": "工具制造者，但作为一种系统性的、目的明确的、组织化的工作方法，制造工具是独特的人类活动",
+    "qa_type": "definition",
+    "source_doc": "认识管理",
+    "chapter": "第14章　工作、做工与员工",
+    "chunk_id": "认识管理_small_chunk_71"
+  },
+  {
+    "question": "1911年标准石油公司被拆包含哪些内容？",
+    "answer": "34家公司，该公司为其中之一，1999年与美孚石油公司合并为埃克森美孚石油公司",
+    "qa_type": "framework",
+    "source_doc": "认识管理",
+    "chapter": "第37章　创新型组织",
+    "chunk_id": "认识管理_small_chunk_179"
+  },
+  {
+    "question": "要么企业被划包含哪些内容？",
+    "answer": "若干部分，每个部分都为一定的成本负责",
+    "qa_type": "framework",
+    "source_doc": "认识管理",
+    "chapter": "第七部分",
+    "chunk_id": "认识管理_small_chunk_192"
+  },
+  {
+    "question": "什么是80/20法则？",
+    "answer": "少数事件对结果产生了主要影響",
+    "qa_type": "definition",
+    "source_doc": "高效管理的8020法则",
+    "chapter": "第1章　你是否願意簡化你的工作和生活",
+    "chunk_id": "高效管理的8020法则_small_chunk_5"
+  },
+  {
+    "question": "什么是該法则？",
+    "answer": "：只有极少数的事情值得关注，但是那些值得关注的事情都非常重要",
+    "qa_type": "definition",
+    "source_doc": "高效管理的8020法则",
+    "chapter": "第2章　秘密武器",
+    "chunk_id": "高效管理的8020法则_small_chunk_6"
+  },
+  {
+    "question": "我们似乎很容易将公司的客戶从生意的角度包含哪些内容？",
+    "answer": "好的或者壞的：业餘交易者——那些有一些錢，喜歡交易，但是並不以此为生的愛好者——比职业交易者给公司帶来多得多的利潤",
+    "qa_type": "framework",
+    "source_doc": "高效管理的8020法则",
+    "chapter": "第3章　方法一：探究型管理者",
+    "chunk_id": "高效管理的8020法则_small_chunk_15"
+  },
+  {
+    "question": "什么是而此前我们？",
+    "answer": "望依靠这些资源来开始我们自己业务的",
+    "qa_type": "definition",
+    "source_doc": "高效管理的8020法则",
+    "chapter": "第4章　方法二：做一个有超级链接能力的管理者",
+    "chunk_id": "高效管理的8020法则_small_chunk_19"
+  },
+  {
+    "question": "什么是我所謂的「槓桿」？",
+    "answer": "任何能扩大投入效率的簡单工具，从而让你達到事半功倍的效果",
+    "qa_type": "definition",
+    "source_doc": "高效管理的8020法则",
+    "chapter": "第6章　方法四：槓桿管理者",
+    "chunk_id": "高效管理的8020法则_small_chunk_28"
+  },
+  {
+    "question": "那是一个包含哪些内容？",
+    "answer": "農民和有一技之长的工匠",
+    "qa_type": "framework",
+    "source_doc": "高效管理的8020法则",
+    "chapter": "第9章　方法七：时间充裕的管理者",
+    "chunk_id": "高效管理的8020法则_small_chunk_41"
+  }
+]

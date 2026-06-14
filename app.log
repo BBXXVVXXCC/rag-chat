@@ -1,0 +1,53 @@
+2026-06-01 15:35:32,668 - INFO - No device provided, using cpu
+2026-06-01 15:35:33,596 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-01 15:37:37,369 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-01 15:37:47,946 - INFO - New session created: session-1780299467.946546
+2026-06-01 16:21:29,226 - INFO - No device provided, using cpu
+2026-06-01 16:21:30,996 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-01 17:37:32,510 - INFO - No device provided, using cpu
+2026-06-01 17:37:33,425 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-01 17:51:46,827 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-01 18:26:49,880 - INFO - No device provided, using cpu
+2026-06-01 18:26:50,804 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-01 18:43:16,569 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-01 18:44:10,522 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-01 19:10:50,382 - INFO - No device provided, using cpu
+2026-06-01 19:10:51,292 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-01 19:11:29,675 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-01 19:11:44,658 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-01 19:14:41,166 - INFO - No device provided, using cpu
+2026-06-01 19:14:42,086 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-01 19:24:33,530 - INFO - No device provided, using cpu
+2026-06-01 19:24:34,442 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-02 21:59:59,754 - INFO - No device provided, using cpu
+2026-06-02 22:00:00,697 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-02 22:01:36,316 - INFO - No device provided, using cpu
+2026-06-02 22:01:37,225 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-10 12:53:10,864 - INFO - No device provided, using cpu
+2026-06-10 12:53:11,788 - INFO - Loading SentenceTransformer model from BAAI/bge-large-zh-v1.5.
+2026-06-14 12:11:22,110 - INFO - 初始化RAG管道...
+2026-06-14 12:11:22,112 - DEBUG - Building prefix dict from the default dictionary ...
+2026-06-14 12:11:22,112 - DEBUG - Loading model from cache C:\Users\ADMINI~1\AppData\Local\Temp\jieba.cache
+2026-06-14 12:11:22,604 - DEBUG - Loading model cost 0.492 seconds.
+2026-06-14 12:11:22,605 - DEBUG - Prefix dict has been built successfully.
+2026-06-14 12:11:37,567 - INFO - No device provided, using cpu
+2026-06-14 12:11:37,568 - INFO - Loading SentenceTransformer model from C:\Users\Administrator\Desktop\rag-chat\models\BAAI\bge-large-zh-v1___5.
+2026-06-14 12:26:27,640 - INFO - RAG管道初始化完成
+2026-06-14 12:28:06,066 - INFO - 初始化RAG管道...
+2026-06-14 12:28:32,777 - INFO - 初始化RAG管道...
+2026-06-14 12:28:59,409 - INFO - No device provided, using cpu
+2026-06-14 12:28:59,409 - INFO - Loading SentenceTransformer model from C:\Users\Administrator\Desktop\rag-chat\models\BAAI\bge-large-zh-v1___5.
+2026-06-14 12:28:59,581 - DEBUG - Building prefix dict from the default dictionary ...
+2026-06-14 12:28:59,581 - DEBUG - Loading model from cache C:\Users\ADMINI~1\AppData\Local\Temp\jieba.cache
+2026-06-14 12:28:59,878 - DEBUG - Loading model cost 0.297 seconds.
+2026-06-14 12:28:59,878 - DEBUG - Prefix dict has been built successfully.
+2026-06-14 12:29:08,589 - INFO - RAG管道初始化完成
+2026-06-14 12:29:16,742 - INFO - No device provided, using cpu
+2026-06-14 12:29:16,742 - INFO - Loading SentenceTransformer model from C:\Users\Administrator\Desktop\rag-chat\models\BAAI\bge-large-zh-v1___5.
+2026-06-14 12:29:16,921 - DEBUG - Building prefix dict from the default dictionary ...
+2026-06-14 12:29:16,921 - DEBUG - Loading model from cache C:\Users\ADMINI~1\AppData\Local\Temp\jieba.cache
+2026-06-14 12:29:17,208 - DEBUG - Loading model cost 0.287 seconds.
+2026-06-14 12:29:17,208 - DEBUG - Prefix dict has been built successfully.
+2026-06-14 12:29:26,095 - INFO - RAG管道初始化完成
+2026-06-14 12:33:07,312 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 12:33:39,569 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
